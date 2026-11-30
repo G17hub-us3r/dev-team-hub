@@ -6,3 +6,4 @@
 ## Contribución al Proyecto: Módulo de perfil y herramientas
 
 > 'El código limpio es el mejor regalo para tu equipo.'
+## GitHub: @G17hub-us3r
